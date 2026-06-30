@@ -1,0 +1,153 @@
+/* ÅTERSTÄLL WEBBLÄSARENS STANDARDSTILAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GRUNDFÄRGER OCH TYPOGRAFI */
+body {
+ background-color: #F8F9F6 ;
+ color: #1e2a1e ;
+ font-family: 'Inter, sans-serif';
+ line-height: 1.6;
+}
+
+h1, h2, h3 {
+ font-family: 'Playfair Display', serif;
+color: #1e2a1e ;
+}
+
+/* Navigation */
+nav {
+ display: flex;
+ justify-content: center;
+ gap: 60px;
+ align-items: center;
+ padding: 20px 60px;
+ background-color:#FFFFFF ;
+ BOX-SHADOW: 0 2PX 8PX RGBA(0, 0, 0, 0.06) ;
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #4A7C59;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+nav ul a {
+  text-decoration: none;
+  color: #1E2A1E;
+  font-size: 0.95rem;
+}
+
+nav ul a:hover {
+  color: #4A7C59;
+}
+
+/* HERO */
+#hero {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #F8F9F6;
+}
+
+#hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+#hero p {
+  font-size: 1.2rem;
+  color: #4A7C59;
+  margin-bottom: 32px;
+}
+
+.knapp {
+  display: inline-block;
+  background-color: #4A7C59;
+  color: #FFFFFF;
+  padding: 14px 32px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.knapp:hover {
+  background-color: #3a6347;
+}
+
+/* SEKTIONER */
+section {
+  padding: 80px 60px;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 12px;
+}
+
+form label {
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+form input,
+form select {
+  padding: 10px 14px;
+  border: 1px solid #8BBF9F;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  background-color: #FFFFFF;
+}
+
+form button {
+  background-color: #4A7C59;
+  color: #FFFFFF;
+  padding: 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+form button:hover {
+  background-color: #3a6347;
+}
+
+#kontakt {
+  text-align: center;
+   padding-top: 40px;
+}
+
+#tjanster ul {
+  list-style: none;
+  display: inline-block;
+  text-align: left;
+}
+
+#tjanster, #priser {
+  text-align: center;
+}
+
+#tjanster ul, #priser ul {
+  list-style: none;
+  display: inline-block;
+  text-align: left;
+}
